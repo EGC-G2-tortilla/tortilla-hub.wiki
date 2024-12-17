@@ -10,9 +10,7 @@
 | [Ruiz Lopez, Daniel](https://github.com/Danielruizlopezcc) | 45.5 | 21 | 2702 | 11 | 20 | Upload from GitHub or ZIP, Download All Datasets |
 | **TOTAL** |tHH | tXX | tYY | tZZ | tII | Descripción breve |
 
-Los miembros del grupo nos pusimos de acuerdo en emplear Clockify, una herramienta que hemos usado a la hora de medir el tiempo que hemos dedicado al proyecto<sup>[1]</sup>.
-
-1: hola
+Los miembros del grupo nos pusimos de acuerdo en emplear Clockify, una herramienta que hemos usado a la hora de medir el tiempo que hemos dedicado al proyecto. [Cambiar con el acuerdo del clocky y poner, ver en el acta](./Diario-del-Equipo#acta-2024-01)
 
 
 ---
