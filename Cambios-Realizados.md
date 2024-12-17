@@ -4,9 +4,9 @@
 - Ramón Gavira Sánchez
 - Daniel Fernández Caballero
 
-###**Descripción:**
+### **Descripción:**
 
-###**Consideraciones para poder probarlo:**
+### **Consideraciones para poder probarlo:**
 
 ## Discord Bot Integration
 
@@ -14,7 +14,7 @@
 - Ramón Gavira Sánchez
 - Daniel Fernández Caballero
 
-###**Descripción:**
+### **Descripción:**
 El bot de Discord tiene como objetivo **simular las funcionalidades de la página principal de UVLHUB** dentro de un servidor de Discord. Ofrece una interfaz accesible mediante **comandos slash**, permitiendo a los usuarios interactuar con los datos y servicios de UVLHUB directamente desde Discord.
 
 ---
@@ -48,7 +48,7 @@ El bot replica las **principales características** de la homepage de UVLHUB:
 De este modo, los usuarios pueden acceder a **toda la funcionalidad clave** de la plataforma web sin salir de Discord, mejorando la accesibilidad y la experiencia del usuario.
 
 
-###**Consideraciones para poder probarlo:**
+### **Consideraciones para poder probarlo:**
 
 
 ## Descarga de todos los modelos y sus conversiones
