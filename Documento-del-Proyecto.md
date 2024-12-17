@@ -43,9 +43,6 @@ En la siguiente sección se documentan las nuevas funcionalidades.
 4. [Ver el perfil y sus datasets de otro usuario](./Work-Items#ver-el-perfil-y-sus-datasets-de-otro-usuario)  
 5. [FM-Fact-Label de modelos y dataset](./Work-Items#fm-fact-label-de-modelos-y-dataset)
 
-#### _Work Items_
-
-
 #### _Integración y despliegue continuo_
 - **Workflow Daily Dependency Check and Graph Generation**: Este workflow asegura que las dependencias del proyecto sean seguras y estén actualizadas. Genera un informe con posibles vulnerabilidades detectadas en las librerías utilizadas, indicando su gravedad y cómo corregirlas. Además, organiza esta información en un reporte claro para que el equipo pueda tomar medidas rápidas y efectivas. También ayuda a visualizar las relaciones entre las dependencias para una mejor comprensión del proyecto y facilita el mantenimiento proactivo, evitando problemas futuros.
 
