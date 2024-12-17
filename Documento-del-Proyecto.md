@@ -48,6 +48,8 @@ En la siguiente sección se documentan las nuevas funcionalidades.
 #### _Integración y despliegue continuo_
 En la siguiente sección se documentan los cambios del equipo en términos de integración y despliegue continuo
 
+- [Doble despliegue en Render](./Integración-y-despliegue-continuo#doble-despliegue-en-render)
+- [Lighthouse Audit](./Integración-y-despliegue-continuo#lighthouse-audit)
 - [Workflow Daily Dependency Check and Graph Generation](./Integración-y-despliegue-continuo#workflow-daily-dependency-check-and-graph-generation)
 
 # Visión global del proceso de desarrollo
