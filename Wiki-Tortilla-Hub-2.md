@@ -1,15 +1,24 @@
 # Bienvenidos al Proyecto **TORTILLA-HUB-2**  
 Este es el espacio colaborativo donde documentamos todo lo relacionado con nuestro equipo y proyecto.  
 
+* Curso escolar: 2024/2025
+* Asignatura: Evolución y Gestión de la Configuración
+
+
 ---
 
-## 📋 **Miembros del Equipo**  
-- **Manuel Francisco Barcia Jiménez**
-- **Daniel Fernández Caballero**
-- **Daniel Ruiz López**
-- **Rafael Pulido Cifuentes**
-- **Alberto Carmona Sicre**
-- **Ramón Gavira Sánchez**
+## 📋 **Miembros del Equipo**
+
+| Miembro     |  Implicación |
+| ---      | ---       |
+| Barcia Jiménez, Manuel Francisco  | 10         |
+| Carmona Sicre, Alberto| 10    |
+| Fernandez Caballero, Daniel | 7.5    |
+| Gavira Sánchez, Ramón | 8.5    |
+| Pulido Cifuentes, Rafael  | 10     |
+| Ruiz Lopez, Daniel  | 8    |
+
+
 
 ---
 
@@ -25,4 +34,9 @@ Aquí encontrarás acceso directo a las páginas más importantes del proyecto:
 
 
 ---
+
+## 🔗💻 Enlaces de interés
+- [Repositorio de código](https://github.com/EGC-G2-tortilla/tortilla-hub)
+- [Sistema desplegado](https://tortilla-hub-production.onrender.com/)
+- [Sistema desplegado con datos de prueba](https://tortilla-hub-development.onrender.com/)
  
