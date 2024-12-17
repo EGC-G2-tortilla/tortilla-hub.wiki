@@ -5,14 +5,14 @@
 | [Barcia Jiménez, Manuel Francisco](https://github.com/manbarjim2) | 36| 22 |YY | 12 (junto a Alberto) | 10 | FM-Fact-Label, View-user-profile
 | [Carmona Sicre, Alberto](https://github.com/albcarsic) | 24  | 16 |YY | 12 (junto a Manuel)| 8 | FM-Fact-Label, View-user-profile
 | [Fernandez Caballero, Daniel](https://github.com/DaniFdezCab) |HH | XX  | YY| ZZ| II | Descripción breve
-| [Gavira Sánchez,Ramón](https://github.com/rgavira123)  | HH | XX |YY |ZZ  |18[^1] | Descripción breve
+| [Gavira Sánchez,Ramón](https://github.com/rgavira123)  | HH | XX |YY |ZZ  |18 | Descripción breve
 | [Pulido Cifuentes, Rafael](https://github.com/rafpulcif) | 45 | 23 | 1487 | 12 | 19 | Upload from GitHub or ZIP, Download All Datasets |
 | [Ruiz Lopez, Daniel](https://github.com/Danielruizlopezcc) | 45.5 | 21 | 2702 | 11 | 20 | Upload from GitHub or ZIP, Download All Datasets |
 | **TOTAL** |tHH | tXX | tYY | tZZ | tII | Descripción breve |
 
-Los miembros del grupo nos pusimos de acuerdo en emplear Clockify, una herramienta que hemos usado a la hora de medir el tiempo que hemos dedicado al proyecto[^1].
+Los miembros del grupo nos pusimos de acuerdo en emplear Clockify, una herramienta que hemos usado a la hora de medir el tiempo que hemos dedicado al proyecto<sup>[1]</sup>.
 
-[^1]: buenas a todos
+[1]: buenas a todos
 ---
 
 # Integración con otros equipos
