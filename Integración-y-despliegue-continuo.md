@@ -15,9 +15,6 @@ El equipo se vio en la necesidad de tener datos para probar los Work Item antes 
 **Resultados**:
 #### **Servidor de Producción**  
 [Acceder al servidor de producción](https://tortilla-hub-production.onrender.com/)
-
----
-
 #### **Servidor de Desarrollo**  
 [Acceder al servidor de desarrollo con datos de prueba](https://tortila-hub-development.onrender.com/)
 
