@@ -38,16 +38,9 @@ El bot de Discord tiene como objetivo **simular las funcionalidades de la págin
    - Categoriza los comandos para que sean más fáciles de entender y usar.
 
 
-
-**¿Qué Simula?**
-El bot replica las **principales características** de la homepage de UVLHUB:
-- Consulta de datos y estadísticas.
-- Visualización de información ordenada y categorizada.
-- Interactividad mediante botones y navegación.
-
 De este modo, los usuarios pueden acceder a **toda la funcionalidad clave** de la plataforma web sin salir de Discord, mejorando la accesibilidad y la experiencia del usuario.
----
 
+---
 ### **Consideraciones para poder probarlo**
 
 Para verificar y comprobar la funcionalidad completa del bot, es necesario disponer de los **datos y servicios** asociados a la plataforma. Por este motivo, este Work Item está **ligado directamente** al servidor de desarrollo de la aplicación:
