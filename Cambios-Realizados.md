@@ -52,8 +52,8 @@ De este modo, los usuarios pueden acceder a **toda la funcionalidad clave** de l
 
 Para verificar y comprobar la funcionalidad completa del bot, es necesario disponer de los **datos y servicios** asociados a la plataforma. Por este motivo, este Work Item está **ligado directamente** al servidor de desarrollo de la aplicación:
 
-- **Servidor de Desarrollo**: [https://tortilla-hub-development.onrender.com](https://tortilla-hub-development.onrender.com)  
-- **Ver también**: [./Integración-y-despliegue-continuo#doble-despliegue-en-render](./Integración-y-despliegue-continuo#doble-despliegue-en-render)
+- **Servidor de Desarrollo**: [Enlace](https://tortilla-hub-development.onrender.com)  
+- **Ver también**: [Doble Despliegue Render](./Integración-y-despliegue-continuo#doble-despliegue-en-render)
 
 ---
 
