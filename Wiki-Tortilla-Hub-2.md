@@ -25,12 +25,11 @@ Este es el espacio colaborativo donde documentamos todo lo relacionado con nuest
 ## 🔗 **Enlaces a las Secciones Principales**  
 Aquí encontrarás acceso directo a las páginas más importantes del proyecto:
 
-1. **[Portada del Proyecto](./1.-Portada-del-Proyecto)**   
+ 
+1. **[Diario del Equipo](./Diario-del-Equipo)**  
 
-2. **[Diario del Equipo](./2.-Diario-del-Equipo)**  
 
-
-3. **[Documento del Proyecto](./3.-Documento-del-Proyecto)**  
+2. **[Documento del Proyecto](./Documento-del-Proyecto)**  
 
 
 ---
