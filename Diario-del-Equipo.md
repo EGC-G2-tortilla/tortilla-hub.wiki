@@ -7,11 +7,11 @@
 - [Ruiz Lopez, Daniel](https://github.com/Danielruizlopezcc)
 
 # Resumen de total de reuniones empleadas en el equipo
-- Total de reuniones: 
-- Total de reuniones presenciales: 
-- Total de reuniones virtuales: 
-- Total de tiempo empleado en reuniones presenciales: 
-- Total de tiempo empleado en reuniones virtuales: 
+- Total de reuniones: 6
+- Total de reuniones presenciales: 4
+- Total de reuniones virtuales: 2
+- Total de tiempo empleado en reuniones presenciales: 5 horas
+- Total de tiempo empleado en reuniones virtuales: 2 horas
 ## ACTA 2024-01
 - **Asistentes**:
     - Daniel Fernández Caballero
