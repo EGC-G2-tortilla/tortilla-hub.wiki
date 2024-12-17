@@ -1,5 +1,3 @@
-# Tortilla-hub-2
-
 # Indicadores del Proyecto
 
 | Miembro del equipo     |  Horas |  Commits | LoC | Test | Issues | Work Item|
