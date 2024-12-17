@@ -37,11 +37,11 @@ UVLHub es un repositorio científico diseñado para centralizar y gestionar data
 #### _Cambios realizados_
 En la siguiente sección se documentan las nuevas funcionalidades.
 
-1. [Descarga de todos los modelos y sus conversiones](./Work-Items#descarga-de-todos-los-modelos-y-sus-conversiones)  
-2. [Subida de modelos a dataset desde archivo ZIP](./Work-Items#subida-de-modelos-a-dataset-desde-archivo-zip)  
-3. [Subida de modelos a dataset desde repositorio GitHub](./Work-Items#subida-de-modelos-a-dataset-desde-repositorio-github)  
-4. [Ver el perfil y sus datasets de otro usuario](./Work-Items#ver-el-perfil-y-sus-datasets-de-otro-usuario)  
-5. [FM-Fact-Label de modelos y dataset](./Work-Items#fm-fact-label-de-modelos-y-dataset)
+1. [Descarga de todos los modelos y sus conversiones](./Cambios-Realizados#descarga-de-todos-los-modelos-y-sus-conversiones)  
+2. [Subida de modelos a dataset desde archivo ZIP](./Cambios-Realizados#subida-de-modelos-a-dataset-desde-archivo-zip)  
+3. [Subida de modelos a dataset desde repositorio GitHub](./Cambios-Realizados#subida-de-modelos-a-dataset-desde-repositorio-github)  
+4. [Ver el perfil y sus datasets de otro usuario](./Cambios-Realizados#ver-el-perfil-y-sus-datasets-de-otro-usuario)  
+5. [FM-Fact-Label de modelos y dataset](./Cambios-Realizados#fm-fact-label-de-modelos-y-dataset)
 
 #### _Integración y despliegue continuo_
 En la siguiente sección se documentan los cambios del equipo en términos de integración y despliegue continuo
