@@ -62,6 +62,12 @@ Somos conscientes de las **limitaciones** inherentes a Render, como los periodos
 2. **Invitar el Bot a un Servidor**:  
    - En la **sidebar** de la página web siempre se encuentra disponible el botón para **invitar al bot de Discord** a un servidor.
 
+**Pruebas de Interfaz**
+
+Para probar los tests con Selenium, habrá que definir las variables de entorno `CREDENTIALS_USERNAME` y `CREDENTIALS_PASSWORD` con los datos presentes en este repositorio privado. Si no se utilizan estos datos las pruebas fallarán, esto se debe a que están preparadas para que exista una cuenta de discord asociada y un canal en el que probar los comandos.
+
+[Enlace al Repositorio](https://github.com/rgavira123/claves-tortilla-hub/blob/main/claves.txt)
+
 ---
 
 Al probar el bot en Discord, siempre se debe tener en cuenta la dependencia de la página web. Si el servidor no está activo, los datos no estarán disponibles y, por lo tanto, las funcionalidades del bot no podrán ser evaluadas correctamente.
