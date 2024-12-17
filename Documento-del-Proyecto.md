@@ -2,7 +2,7 @@
 
 | Miembro del equipo     |  Horas |  Commits | LoC | Test | Issues | Work Item|
 | ---      | ---       | ---       | ---  | --- | --- | ---- |
-| [Barcia Jiménez, Manuel Francisco](https://github.com/manbarjim2) | 36| 22 |YY | 12 (junto a Alberto) | 10 | FM-Fact-Label, View-user-profile
+| [Barcia Jiménez, Manuel Francisco](https://github.com/manbarjim2) | 36| 22 | 422 | 12 (junto a Alberto) | 10 | FM-Fact-Label, View-user-profile
 | [Carmona Sicre, Alberto](https://github.com/albcarsic) | 24  | 16 |YY | 12 (junto a Manuel)| 8 | FM-Fact-Label, View-user-profile
 | [Fernandez Caballero, Daniel](https://github.com/DaniFdezCab) |HH | XX  | YY| ZZ| II | Descripción breve
 | [Gavira Sánchez,Ramón](https://github.com/rgavira123)  | HH | 46<sup>[1]</sup>, 37<sup>[2]</sup> |YY |ZZ  |18 | Descripción breve
