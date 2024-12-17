@@ -37,16 +37,18 @@ UVLHub es un repositorio científico diseñado para centralizar y gestionar data
 #### _Cambios realizados_
 En la siguiente sección se documentan las nuevas funcionalidades.
 
-1. [Descarga de todos los modelos y sus conversiones](./Cambios-Realizados#descarga-de-todos-los-modelos-y-sus-conversiones)  
-2. [Subida de modelos a dataset desde archivo ZIP](./Cambios-Realizados#subida-de-modelos-a-dataset-desde-archivo-zip)  
-3. [Subida de modelos a dataset desde repositorio GitHub](./Cambios-Realizados#subida-de-modelos-a-dataset-desde-repositorio-github)  
-4. [Ver el perfil y sus datasets de otro usuario](./Cambios-Realizados#ver-el-perfil-y-sus-datasets-de-otro-usuario)  
-5. [FM-Fact-Label de modelos y dataset](./Cambios-Realizados#fm-fact-label-de-modelos-y-dataset)
+1. [Multiple Login](./Cambios-Realizados#multiple-login)
+2. [Discord Bot Integration](./Cambios-Realizados#discord-bot-integration)
+3. [Descarga de todos los modelos y sus conversiones](./Cambios-Realizados#descarga-de-todos-los-modelos-y-sus-conversiones)  
+4. [Subida de modelos a dataset desde archivo ZIP](./Cambios-Realizados#subida-de-modelos-a-dataset-desde-archivo-zip)  
+5. [Subida de modelos a dataset desde repositorio GitHub](./Cambios-Realizados#subida-de-modelos-a-dataset-desde-repositorio-github)  
+6. [Ver el perfil y sus datasets de otro usuario](./Cambios-Realizados#ver-el-perfil-y-sus-datasets-de-otro-usuario)  
+7. [FM-Fact-Label de modelos y dataset](./Cambios-Realizados#fm-fact-label-de-modelos-y-dataset)
 
 #### _Integración y despliegue continuo_
 En la siguiente sección se documentan los cambios del equipo en términos de integración y despliegue continuo
 
-- [Workflow Daily Dependency Check and Graph Generation](./Integracion-y-despliegue-continuo#workflow-daily-dependency-check-and-graph-generation)
+- [Workflow Daily Dependency Check and Graph Generation](./Integración-y-despliegue-continuo#workflow-daily-dependency-check-and-graph-generation)
 
 # Visión global del proceso de desarrollo
 
