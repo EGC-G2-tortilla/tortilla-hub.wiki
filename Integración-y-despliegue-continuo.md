@@ -13,10 +13,13 @@ El equipo se vio en la necesidad de tener datos para probar los Work Item antes 
 - Se creo un nuevo entrypoint `development_render_entrypoint.sh` en el que hacíamos los comandos `seed` y `reset` para asegurarnos de limpiar y llenar la base de datos en cada despliegue
 
 **Resultados**:
-Dos servidores desplegados,
-[Servidor de producción](https://tortilla-hub-production.onrender.com/)
-<br>
-[Servidor de desarrollo con datos de prueba](https://tortila-hub-development.onrender.com/)
+#### **Servidor de Producción**  
+[Acceder al servidor de producción](https://tortilla-hub-production.onrender.com/)
+
+---
+
+#### **Servidor de Desarrollo**  
+[Acceder al servidor de desarrollo con datos de prueba](https://tortila-hub-development.onrender.com/)
 
 
 
