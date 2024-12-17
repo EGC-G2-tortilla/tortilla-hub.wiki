@@ -12,7 +12,9 @@
 
 Los miembros del grupo nos pusimos de acuerdo en emplear Clockify, una herramienta que hemos usado a la hora de medir el tiempo que hemos dedicado al proyecto<sup>[1]</sup>.
 
-[1]: buenas a todos
+1: hola
+
+
 ---
 
 # Integración con otros equipos
