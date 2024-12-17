@@ -1,10 +1,10 @@
 # Multiple Login
 
 
-# Discord Bot Integration
+## Discord Bot Integration
 
 
-# Descarga de todos los modelos y sus conversiones
+## Descarga de todos los modelos y sus conversiones
 
 Esta implementación ofrece al usuario, incluso sin haber iniciado sesión, la posibilidad de descargar todos los modelos de los datasets presentes en el sistema además de, para cada modelo, una versión convertida a Glencoe, CNF y SPLOT. Esto facilita la tarea de descarga al evitar que el usuario tenga que ir dataset por dataset convirtiendo y descargando cada modelo.
 
