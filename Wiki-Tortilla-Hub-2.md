@@ -15,7 +15,7 @@ Este es el espacio colaborativo donde documentamos todo lo relacionado con nuest
 | Carmona Sicre, Alberto| 10    |
 | Fernandez Caballero, Daniel | 7.5    |
 | Gavira Sánchez, Ramón | 8.5    |
-| Pulido Cifuentes, Rafael  | 8.51     |
+| Pulido Cifuentes, Rafael  | 8     |
 | Ruiz Lopez, Daniel  | 8    |
 
 
