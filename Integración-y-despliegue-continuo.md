@@ -1,16 +1,16 @@
 # Doble Despliegue en Render 
 
-Realizado por:
+**Realizado por**:
 - Ramón Gavira Sánchez
 - Daniel Fernández Caballero
 
-Contexto del cambio:
+**Contexto del cambio**:
 
 
-Descripción del cambio:
+**Descripción del cambio**:
 
 
-Resultados:
+**Resultados**:
 
 
 
