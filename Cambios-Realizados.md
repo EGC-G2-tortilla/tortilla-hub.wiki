@@ -6,7 +6,23 @@
 
 ### **Descripción**
 
+El login múltiple tiene como objetivo facilitar a los usuarios el acceso a UvlHub, permitiendo tanto el inicio de sesión como el registro mediante servicios de autenticación externos. En las interfaces de inicio de sesión y registro, se incluyen tres botones que corresponden a los siguientes proveedores: Google, GitHub y ORCID. Al hacer clic en cualquiera de estos botones, el usuario es redirigido al servicio correspondiente para completar la autenticación, simplificando así el acceso a la plataforma.
+
+---
+
 ### **Consideraciones para poder probarlo**
+
+Todas las pruebas deben realizarse en el [entorno de producción](https://tortilla-hub-production.onrender.com), ya que la aplicación OAuth de GitHub únicamente permite redirecciones hacia una URL específica. Además, ORCID requiere que las solicitudes se realicen a través de servicios HTTPS. Debido a estas dos restricciones, el Work Item de Multiple Login solo puede probarse correctamente en el entorno de producción.
+
+---
+
+**Pruebas de Interfaz**
+
+Para probar los tests con Selenium, habrá que definir las variables de entorno `CREDENTIALS_USERNAME` y `CREDENTIALS_PASSWORD` con los datos presentes en este repositorio privado.Sin estas configuraciones, las pruebas fallarán, ya que están diseñadas para trabajar con una cuenta de prueba configurada previamente.
+
+[Enlace al Repositorio](https://github.com/rgavira123/claves-tortilla-hub/blob/main/claves.txt)
+
+---
 
 ## Discord Bot Integration
 
