@@ -4,10 +4,12 @@ Este es el espacio colaborativo donde documentamos todo lo relacionado con nuest
 ---
 
 ## 📋 **Miembros del Equipo**  
-- **Nombre 1** - Rol  
-- **Nombre 2** - Rol  
-- **Nombre 3** - Rol  
-- **Nombre 4** - Rol  
+- **Manuel Francisco Barcia Jiménez**
+- **Daniel Fernández Caballero**
+- **Daniel Ruiz López**
+- **Rafael Pulido Cifuentes**
+- **Alberto Carmona Sicre**
+- **Ramón Gavira Sánchez**
 
 ---
 
