@@ -34,7 +34,7 @@ Por último, se realizaron avances en la documentación y trazabilidad del proye
 
 UVLHub es un repositorio científico diseñado para centralizar y gestionar datasets de diversos dominios, desde datos genómicos hasta series temporales y geoespaciales. Este sistema sigue los principios de Ciencia Abierta, promoviendo la transparencia, reproducibilidad y colaboración científica.
 
-### Cambios realizados
+#### _Cambios realizados_
 En la siguiente sección se documentan las nuevas funcionalidades.
 
 1. [Descarga de todos los modelos y sus conversiones](./Work-Items#descarga-de-todos-los-modelos-y-sus-conversiones)  
@@ -44,7 +44,9 @@ En la siguiente sección se documentan las nuevas funcionalidades.
 5. [FM-Fact-Label de modelos y dataset](./Work-Items#fm-fact-label-de-modelos-y-dataset)
 
 #### _Integración y despliegue continuo_
-- **Workflow Daily Dependency Check and Graph Generation**: Este workflow asegura que las dependencias del proyecto sean seguras y estén actualizadas. Genera un informe con posibles vulnerabilidades detectadas en las librerías utilizadas, indicando su gravedad y cómo corregirlas. Además, organiza esta información en un reporte claro para que el equipo pueda tomar medidas rápidas y efectivas. También ayuda a visualizar las relaciones entre las dependencias para una mejor comprensión del proyecto y facilita el mantenimiento proactivo, evitando problemas futuros.
+En la siguiente sección se documentan los cambios del equipo en términos de integración y despliegue continuo
+
+- [Workflow Daily Dependency Check and Graph Generation](./Integracion-y-despliegue-continuo#workflow-daily-dependency-check-and-graph-generation)
 
 # Visión global del proceso de desarrollo
 
