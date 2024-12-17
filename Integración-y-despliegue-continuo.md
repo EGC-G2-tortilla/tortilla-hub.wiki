@@ -20,6 +20,34 @@ El equipo se vio en la necesidad de tener datos para probar los Work Item antes 
 
 ## Lighthouse Audit
 
+**Realizado por**:  
+- Ramón Gavira Sánchez  
+
+**Contexto del cambio**:  
+El equipo necesitaba garantizar la **accesibilidad** de la plataforma, además de validar que no existieran regresiones en este aspecto al desplegar cambios en la rama principal (_main_). Para ello, se implementó un proceso automatizado utilizando **Lighthouse**, que genera informes cada vez que se realiza un **merge** a la rama principal (_main_).  
+
+Se decidió que los informes generados debían estar accesibles como **artefactos** dentro del apartado **Actions** de GitHub, facilitando su descarga y análisis.
+
+---
+
+**Descripción del cambio**:  
+- Se creó un nuevo **workflow de GitHub Actions** (`lighthouse-audit.yml`) que ejecuta auditorías automatizadas con **Lighthouse**.  
+- El workflow realiza los siguientes pasos:  
+  1. Ejecuta un script utilizando **Puppeteer** para iniciar sesión en el servidor con credenciales almacenadas como **GitHub Secrets**.  
+  2. Analiza las **rutas privadas** primero, estando autenticado.  
+  3. Navega a la ruta de **logout** para cerrar sesión.  
+  4. Analiza las **rutas públicas**, como las páginas de inicio de sesión y registro.  
+- Los resultados de cada auditoría se generan como archivos **HTML** dentro de un directorio `reports/`.  
+- Finalmente, los informes se suben como **artefactos** accesibles desde el apartado **Actions** de GitHub.
+
+---
+
+**Resultados**:  
+- Los informes generados permiten evaluar las métricas de **accesibilidad** y detectar problemas en las rutas tanto públicas como privadas de la aplicación.  
+- Los artefactos son accesibles cada vez que se realiza un **merge** a la rama **main**.  
+- Un ejemplo de los informes generados se puede ver en el siguiente repositorio:  
+  [Ver informes Lighthouse generados](https://github.com/rgavira123/claves-tortilla-hub/blob/main/lighthouse-reports.zip)
+
 
 ## Workflow Daily Dependency Check and Graph Generation
 
