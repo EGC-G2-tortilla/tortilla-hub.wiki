@@ -2,8 +2,8 @@
 
 | Miembro del equipo     |  Horas |  Commits | LoC | Test | Issues | Work Item|
 | ---      | ---       | ---       | ---  | --- | --- | ---- |
-| [Barcia Jiménez, Manuel Francisco](https://github.com/manbarjim2) | 36 | 22 | YY | 12 (junto a Alberto) | 10 | FM-Fact-Label, View-user-profile |
-| [Carmona Sicre, Alberto](https://github.com/albcarsic) | 24 | 16 | YY | 12 (junto a Manuel) | 8 | FM-Fact-Label, View-user-profile |
+| [Barcia Jiménez, Manuel Francisco](https://github.com/manbarjim2) | 36 | 22 | 515 | 12 (junto a Alberto) | 10 | FM-Fact-Label, View-user-profile |
+| [Carmona Sicre, Alberto](https://github.com/albcarsic) | 24 | 16 | 536 | 12 (junto a Manuel) | 8 | FM-Fact-Label, View-user-profile |
 | [Fernandez Caballero, Daniel](https://github.com/DaniFdezCab) | 35 horas y 40 minutos | 27<sup>[1]</sup><br>28<sup>[2]</sup> | 848<sup>[1]</sup><br>1285<sup>[2]</sup> | 20 juntos<sup>[3]<br></sup> 9 solos | 8 creadas<br>16 asignadas | Multiple Login, Discord Bot Integration |
 | [Gavira Sánchez, Ramón](https://github.com/rgavira123) | 37 horas y 25 minutos | 38<sup>[1]</sup><br>32<sup>[2]</sup> | 1498<sup>[1]</sup><br>1874<sup>[2]</sup> |20 juntos<sup>[3]<br></sup> 13 solos | 16 creadas<br>22 asignadas | Multiple Login, Discord Bot Integration |
 | [Pulido Cifuentes, Rafael](https://github.com/rafpulcif) | 45 | 23 | 1487 | 12 | 19 | Upload from GitHub or ZIP, Download All Datasets |
