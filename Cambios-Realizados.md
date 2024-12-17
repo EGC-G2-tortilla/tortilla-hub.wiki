@@ -70,7 +70,7 @@ Para probar los tests con Selenium, habrá que definir las variables de entorno 
 
 ---
 
-Al probar el bot en Discord, siempre se debe tener en cuenta la dependencia de la página web. Si el servidor no está activo, los datos no estarán disponibles y, por lo tanto, las funcionalidades del bot no podrán ser evaluadas correctamente.
+Al probar el bot en Discord, siempre se debe tener en cuenta la dependencia de la página web. Si el servidor no está activo, los datos no estarán disponibles y, por lo tanto, las funcionalidades del bot no podrán ser evaluadas correctamente. Al igual que si probamos los tests y no hemos configurado nuestro `.env` con las claves que se indican tampoco podrán ser evaluadas correctamente.
 
 
 ## Descarga de todos los modelos y sus conversiones
