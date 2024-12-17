@@ -1,6 +1,6 @@
 ## Multiple Login
 
-**Realizado por**:
+### **Realizado por**:
 - Ramón Gavira Sánchez
 - Daniel Fernández Caballero
 
@@ -10,7 +10,7 @@
 
 ## Discord Bot Integration
 
-###**Realizado por**:
+### **Realizado por**:
 - Ramón Gavira Sánchez
 - Daniel Fernández Caballero
 
