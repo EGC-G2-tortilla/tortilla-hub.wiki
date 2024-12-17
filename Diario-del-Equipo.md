@@ -1,9 +1,3 @@
-# TORTILLA-HUB-2
-
-- grupo 2
-- Curso escolar: 2024/2025
-- Asignatura: Evolución y gestión de la configuración
-
 # Miembros del grupo:
 - [Barcia Jiménez, Manuel Francisco](https://github.com/manbarjim2)
 - [Carmona Sicre, Alberto](https://github.com/albcarsic)
