@@ -43,7 +43,7 @@ De este modo, los usuarios pueden acceder a **toda la funcionalidad clave** de l
 ---
 ### **Consideraciones para poder probarlo**
 
-Para verificar este Work Item fue necesario disponer de datos de prueba, es por ello que siguiendo el Doble despliegue en Render, se utilizó el servidor de desarrollo con datos de prueba, y solamente funciona si este servidor está activo.
+Para verificar este Work Item fue necesario disponer de datos de prueba, es por ello que siguiendo el Doble despliegue en Render, se utilizó el servidor de desarrollo con datos de prueba, y solamente funciona si este servidor está activo, ya que se despliegan a la vez en Render.
 
 Se podría haber configurado en el servidor de producción, pero al no tener datos, el bot no mostraba datos relevantes.
 
