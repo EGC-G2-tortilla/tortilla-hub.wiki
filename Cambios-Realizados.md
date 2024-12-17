@@ -43,7 +43,9 @@ De este modo, los usuarios pueden acceder a **toda la funcionalidad clave** de l
 ---
 ### **Consideraciones para poder probarlo**
 
-Para verificar y comprobar la funcionalidad completa del bot, es necesario disponer de los **datos y servicios** asociados a la plataforma. Por este motivo, este Work Item está **ligado directamente** al servidor de desarrollo de la aplicación:
+Para verificar este Work Item fue necesario disponer de datos de prueba, es por ello que siguiendo el Doble despliegue en Render, se utilizó el servidor de desarrollo con datos de prueba, y solamente funciona si este servidor está activo.
+
+Se podría haber configurado en el servidor de producción, pero al no tener datos, el bot no mostraba datos relevantes.
 
 - **Servidor de Desarrollo**: [Enlace](https://tortilla-hub-development.onrender.com)  
 - **Ver también**: [Doble Despliegue Render](./Integración-y-despliegue-continuo#doble-despliegue-en-render)
