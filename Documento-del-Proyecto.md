@@ -35,9 +35,13 @@ Por último, se realizaron avances en la documentación y trazabilidad del proye
 UVLHub es un repositorio científico diseñado para centralizar y gestionar datasets de diversos dominios, desde datos genómicos hasta series temporales y geoespaciales. Este sistema sigue los principios de Ciencia Abierta, promoviendo la transparencia, reproducibilidad y colaboración científica.
 
 ### Cambios realizados
-En la siguiente sección se documentan las 6 nuevas funcionalidades.
+En la siguiente sección se documentan las nuevas funcionalidades.
 
-[Work Items](./Work-Items)
+1. [Descarga de todos los modelos y sus conversiones](./Work-Items#descarga-de-todos-los-modelos-y-sus-conversiones)  
+2. [Subida de modelos a dataset desde archivo ZIP](./Work-Items#subida-de-modelos-a-dataset-desde-archivo-zip)  
+3. [Subida de modelos a dataset desde repositorio GitHub](./Work-Items#subida-de-modelos-a-dataset-desde-repositorio-github)  
+4. [Ver el perfil y sus datasets de otro usuario](./Work-Items#ver-el-perfil-y-sus-datasets-de-otro-usuario)  
+5. [FM-Fact-Label de modelos y dataset](./Work-Items#fm-fact-label-de-modelos-y-dataset)
 
 #### _Work Items_
 - **Descarga de todos los modelos y sus conversiones:** Esta implementación ofrece al usuario, incluso sin haber iniciado sesión, la posibilidad de descargar todos los modelos de los datasets presentes en el sistema además de, para cada modelo, una versión convertida a Glencoe, CNF y SPLOT. Esto facilita la tarea de descarga al evitar que el usuario tenga que ir dataset por dataset convirtiendo y descargando cada modelo.
