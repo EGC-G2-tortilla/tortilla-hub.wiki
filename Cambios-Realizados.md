@@ -6,7 +6,7 @@
 
 ### **Descripción**
 
-El login múltiple tiene como objetivo facilitar a los usuarios el acceso a UvlHub, permitiendo tanto el inicio de sesión como el registro mediante servicios de autenticación externos. En las interfaces de inicio de sesión y registro, se incluyen tres botones que corresponden a los siguientes proveedores: Google, GitHub y ORCID. Al hacer clic en cualquiera de estos botones, el usuario es redirigido al servicio correspondiente para completar la autenticación, simplificando así el acceso a la plataforma.
+El login múltiple tiene como objetivo facilitar a los usuarios el acceso a UvlHub, permitiendo tanto el inicio de sesión como el registro mediante servicios de autenticación externos. En las interfaces de inicio de sesión y registro, se incluyen tres botones que corresponden a los siguientes proveedores: **Google**, **GitHub** y **ORCID**. Al hacer clic en cualquiera de estos botones, el usuario es redirigido al servicio correspondiente para completar la autenticación, simplificando así el acceso a la plataforma.
 
 ---
 
