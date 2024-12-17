@@ -5,14 +5,18 @@
 - Daniel Fernández Caballero
 
 **Contexto del cambio**:
-
+El equipo se vio en la necesidad de tener datos para probar los Work Item antes de desplegar a una versión en producción. Por tanto se propuso disponer de dos servidores desplegados, uno de pre-producción o desarrollo y otro en producción. En concreto en el servidor de desarrollo se decidió poblar la datos con datos de prueba cada vez que se desplegaba, para que la persona que fusionara a la rama _develop_ pudiera comprobar sus cambios con datos reales, ya que la versión en producción debe estar vacía.
 
 
 **Descripción del cambio**:
-
+- Se creo un nuevo Docker file `Dockerfile.render-dev` en el que se instalaba el paquete _rosemary_ para poder utilizarlo en el contenedor
+- Se creo un nuevo entrypoint `development_render_entrypoint.sh` en el que hacíamos los comandos `seed` y `reset` para asegurarnos de limpiar y llenar la base de datos en cada despliegue
 
 **Resultados**:
-
+Dos servidores desplegados,
+[Servidor de producción](https://tortilla-hub-production.onrender.com/)
+<br>
+[Servidor de desarrollo con datos de prueba](https://tortila-hub-development.onrender.com/)
 
 
 
