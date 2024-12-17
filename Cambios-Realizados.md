@@ -37,7 +37,7 @@ El bot de Discord tiene como objetivo **simular las funcionalidades de la págin
    - El comando `/help` organiza y muestra todas las funcionalidades disponibles del bot.
    - Categoriza los comandos para que sean más fáciles de entender y usar.
 
----
+
 
 **¿Qué Simula?**
 El bot replica las **principales características** de la homepage de UVLHUB:
@@ -46,9 +46,30 @@ El bot replica las **principales características** de la homepage de UVLHUB:
 - Interactividad mediante botones y navegación.
 
 De este modo, los usuarios pueden acceder a **toda la funcionalidad clave** de la plataforma web sin salir de Discord, mejorando la accesibilidad y la experiencia del usuario.
-
+---
 
 ### **Consideraciones para poder probarlo**
+
+Para verificar y comprobar la funcionalidad completa del bot, es necesario disponer de los **datos y servicios** asociados a la plataforma. Por este motivo, este Work Item está **ligado directamente** al servidor de desarrollo de la aplicación:
+
+- **Servidor de Desarrollo**: [https://tortilla-hub-development.onrender.com](https://tortilla-hub-development.onrender.com)  
+- **Ver también**: [./Integración-y-despliegue-continuo#doble-despliegue-en-render](./Integración-y-despliegue-continuo#doble-despliegue-en-render)
+
+---
+
+**Limitaciones de Render**
+
+Somos conscientes de las **limitaciones** inherentes a Render, como los periodos de inactividad donde la página no carga si no se realiza una petición previa. Por ello, es fundamental:
+
+1. **Forzar la carga de la página** antes de probar cualquier funcionalidad.  
+   - Esto puede llevar un tiempo considerable debido a los recursos del servidor en Render.
+
+2. **Invitar el Bot a un Servidor**:  
+   - En la **sidebar** de la página web siempre se encuentra disponible el botón para **invitar al bot de Discord** a un servidor.
+
+---
+
+Al probar el bot en Discord, siempre se debe tener en cuenta la dependencia de la página web. Si el servidor no está activo, los datos no estarán disponibles y, por lo tanto, las funcionalidades del bot no podrán ser evaluadas correctamente.
 
 
 ## Descarga de todos los modelos y sus conversiones
