@@ -2,19 +2,19 @@
 
 | Miembro del equipo     |  Horas |  Commits | LoC | Test | Issues | Work Item|
 | ---      | ---       | ---       | ---  | --- | --- | ---- |
-| [Barcia Jiménez, Manuel Francisco](https://github.com/manbarjim2) | 36| 22 |YY | 12 (junto a Alberto) | 10 | FM-Fact-Label, View-user-profile
-| [Carmona Sicre, Alberto](https://github.com/albcarsic) | 24  | 16 |YY | 12 (junto a Manuel)| 8 | FM-Fact-Label, View-user-profile
-| [Fernandez Caballero, Daniel](https://github.com/DaniFdezCab) |HH | XX  | YY| ZZ| II | Descripción breve
-| [Gavira Sánchez,Ramón](https://github.com/rgavira123)  | HH | 46<sup>[1]</sup>, 37<sup>[2]</sup> |YY |ZZ  |18 | Descripción breve
+| [Barcia Jiménez, Manuel Francisco](https://github.com/manbarjim2) | 36 | 22 | YY | 12 (junto a Alberto) | 10 | FM-Fact-Label, View-user-profile |
+| [Carmona Sicre, Alberto](https://github.com/albcarsic) | 24 | 16 | YY | 12 (junto a Manuel) | 8 | FM-Fact-Label, View-user-profile |
+| [Fernandez Caballero, Daniel](https://github.com/DaniFdezCab) | 35 horas y 40 minutos | 27<sup>[1]</sup><br>28<sup>[2]</sup> | 848<sup>[1]</sup><br>1285<sup>[2]</sup> | 20 juntos<sup>[3]<br></sup> 9 solos | 8 creadas<br>16 asignadas | Multiple Login, Discord Bot Integration |
+| [Gavira Sánchez, Ramón](https://github.com/rgavira123) | 37 horas y 25 minutos | 38<sup>[1]</sup><br>32<sup>[2]</sup> | 1498<sup>[1]</sup><br>1874<sup>[2]</sup> |20 juntos<sup>[3]<br></sup> 13 solos | 16 creadas<br>22 asignadas | Multiple Login, Discord Bot Integration |
 | [Pulido Cifuentes, Rafael](https://github.com/rafpulcif) | 45 | 23 | 1487 | 12 | 19 | Upload from GitHub or ZIP, Download All Datasets |
-| [Ruiz Lopez, Daniel](https://github.com/Danielruizlopezcc) | 45.5 | 21 | 2702<sup>[1]</sup>, 857<sup>[2]</sup>| 11 | 20 | Upload from GitHub or ZIP, Download All Datasets |
-| **TOTAL** |tHH | tXX | tYY | tZZ | tII | Descripción breve |
+| [Ruiz Lopez, Daniel](https://github.com/Danielruizlopezcc) | 45.5 | 21 | 2702 | 11 | 20 | Upload from GitHub or ZIP, Download All Datasets |
+| **TOTAL** | 223 horas <br>40 minutos | 55<sup>[1]</sup>, 49<sup>[2]</sup> | 4846<sup>[1]</sup>, 5861<sup>[2]</sup> | 89 | 57 creadas | - |
 
 Los miembros del grupo nos pusimos de acuerdo en emplear Clockify, una herramienta que hemos usado a la hora de medir el tiempo que hemos dedicado al proyecto. [Cambiar con el acuerdo del clocky y poner, ver en el acta](./Diario-del-Equipo#acta-2024-01)
 
 [1]: Datos según el workflow de estadísticas del repositorio
 [2]: Datos según _Insights_ de GitHub
-
+[3]: Realizado por la pareja (Ramón Gavira, Daniel Fernández)
 
 ---
 
@@ -48,8 +48,6 @@ En la siguiente sección se documentan las nuevas funcionalidades.
 #### _Integración y despliegue continuo_
 En la siguiente sección se documentan los cambios del equipo en términos de integración y despliegue continuo
 
-- [Doble despliegue en Render](./Integración-y-despliegue-continuo#doble-despliegue-en-render)
-- [Lighthouse Audit](./Integración-y-despliegue-continuo#lighthouse-audit)
 - [Workflow Daily Dependency Check and Graph Generation](./Integración-y-despliegue-continuo#workflow-daily-dependency-check-and-graph-generation)
 
 # Visión global del proceso de desarrollo
@@ -97,4 +95,3 @@ UVLHub representa un avance significativo en la gestión de datasets científico
 4. Optimización del sistema de búsqueda: Mejorar la velocidad y precisión del motor de búsqueda para manejar grandes volúmenes de datos.
 
 Este enfoque asegura que UVLHub siga evolucionando como una herramienta líder en el ámbito de la Ciencia Abierta.
-
