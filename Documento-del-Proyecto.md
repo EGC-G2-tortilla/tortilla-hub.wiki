@@ -8,7 +8,7 @@
 | [Gavira Sánchez, Ramón](https://github.com/rgavira123) | 37 horas y 25 minutos | 38<sup>[1]</sup><br>32<sup>[2]</sup> | 1498<sup>[1]</sup><br>1874<sup>[2]</sup> |20 juntos<sup>[3]<br></sup> 13 solos | 16 creadas<br>22 asignadas | Multiple Login, Discord Bot Integration |
 | [Pulido Cifuentes, Rafael](https://github.com/rafpulcif) | 45 | 23 | 1487 | 12 | 19 | Upload from GitHub or ZIP, Download All Datasets |
 | [Ruiz Lopez, Daniel](https://github.com/Danielruizlopezcc) | 45.5 | 21 | 2702 | 11 | 20 | Upload from GitHub or ZIP, Download All Datasets |
-| **TOTAL** | 223 horas <br>40 minutos | 55<sup>[1]</sup>, 49<sup>[2]</sup> | 4846<sup>[1]</sup>, 8403<sup>[2]</sup> | 89 | 57 creadas | - |
+| **TOTAL** | 223 horas <br>40 minutos | 55<sup>[1]</sup>, 142<sup>[2]</sup> | 4846<sup>[1]</sup>, 8403<sup>[2]</sup> | 89 | 57 creadas | - |
 
 Los miembros del grupo nos pusimos de acuerdo en emplear Clockify, una herramienta que hemos usado a la hora de medir el tiempo que hemos dedicado al proyecto. [Ver en el acta](./Diario-del-Equipo#acta-2024-02)
 
