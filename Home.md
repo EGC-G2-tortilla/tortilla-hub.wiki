@@ -13,8 +13,8 @@ Este es el espacio colaborativo donde documentamos todo lo relacionado con nuest
 | ---      | ---       |
 | Barcia Jiménez, Manuel Francisco  | 10         |
 | Carmona Sicre, Alberto| 10    |
-| Fernandez Caballero, Daniel | 7.5    |
-| Gavira Sánchez, Ramón | 8.5    |
+| Fernandez Caballero, Daniel | 10    |
+| Gavira Sánchez, Ramón | 10    |
 | Pulido Cifuentes, Rafael  | 10     |
 | Ruiz Lopez, Daniel  | 10   |
 
