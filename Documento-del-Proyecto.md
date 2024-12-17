@@ -10,7 +10,7 @@
 | [Ruiz Lopez, Daniel](https://github.com/Danielruizlopezcc) | 45.5 | 21 | 2702 | 11 | 20 | Upload from GitHub or ZIP, Download All Datasets |
 | **TOTAL** | 223 horas <br>40 minutos | 55<sup>[1]</sup>, 49<sup>[2]</sup> | 4846<sup>[1]</sup>, 5861<sup>[2]</sup> | 89 | 57 creadas | - |
 
-Los miembros del grupo nos pusimos de acuerdo en emplear Clockify, una herramienta que hemos usado a la hora de medir el tiempo que hemos dedicado al proyecto. [Cambiar con el acuerdo del clocky y poner, ver en el acta](./Diario-del-Equipo#acta-2024-01)
+Los miembros del grupo nos pusimos de acuerdo en emplear Clockify, una herramienta que hemos usado a la hora de medir el tiempo que hemos dedicado al proyecto. [Ver en el acta](./Diario-del-Equipo#acta-2024-02)
 
 [1]: Datos según el workflow de estadísticas del repositorio
 [2]: Datos según _Insights_ de GitHub
